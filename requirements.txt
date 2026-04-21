@@ -1,0 +1,8 @@
+crewai
+crewai-tools
+litellm
+langchain_huggingface
+dotenv
+
+gradio
+mcp
